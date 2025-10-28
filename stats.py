@@ -3,13 +3,12 @@ def word_count(text):
 
 def char_count(text):
 	count = {}
-	for i in text:
-		i = i.lower()
-		if i in count:
-			count[i] += 1
-		else:
-			count[i] = 1
+	for ch in text:
+		ch = ch.lower()
+		if ch.isalpha():
+			count[ch] = count.get(ch, 0) + 1
 	return count
+
 
 def sort_dict(table):
 	result = []
@@ -17,4 +16,3 @@ def sort_dict(table):
 		result.append({"char": item, "num": table[item]})
 	result.sort(reverse=True, key=lambda x: x["num"])
 	return result
-		
