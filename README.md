@@ -27,12 +27,6 @@ python3 main.py path/to/book.txt            # show top 20 characters (default)
 python3 main.py path/to/book.txt --top 10   # show top 10 characters
 ```
 
-Example files are included in the `books/` directory:
-
-- `books/frankenstein.txt`
-- `books/mobydick.txt`
-- `books/prideandprejudice.txt`
-
 ## Development
 
 No extra dependencies are required. To run the analyzer locally:
